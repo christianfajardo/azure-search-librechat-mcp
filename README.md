@@ -1,4 +1,4 @@
-# azure-search-mcp
+# Azure Search - Librechat MCP
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4)
 ![AI](https://img.shields.io/badge/AI-8A2BE2)
