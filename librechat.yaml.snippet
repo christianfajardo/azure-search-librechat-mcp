@@ -1,0 +1,12 @@
+# Add this to your existing librechat.yaml
+# (make sure the file is mounted into the api container).
+mcpServers:
+  azure-search:
+    type: streamable-http
+    url: http://azure-search-mcp:3001/mcp
+    # Only needed if MCP_AUTH_TOKEN is set in the MCP server's .env.
+    # Reference an env var on the LibreChat side rather than pasting the token:
+    # headers:
+    #   Authorization: "Bearer ${AZURE_SEARCH_MCP_TOKEN}"
+    timeout: 60000
+    iconPath: /assets/search.svg   # optional; remove if you have no icon

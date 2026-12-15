@@ -1,0 +1,15 @@
+services:
+  azure-search-mcp:
+    build: .
+    container_name: azure-search-mcp
+    restart: unless-stopped
+    env_file: .env
+    expose:
+      - "3001"
+    networks:
+      - librechat
+
+networks:
+  librechat:
+    name: librechat_default
+    external: true
