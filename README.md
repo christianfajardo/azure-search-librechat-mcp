@@ -1,5 +1,16 @@
 # azure-search-mcp
 
+![Azure](https://img.shields.io/badge/Azure-0078D4)
+![AI](https://img.shields.io/badge/AI-8A2BE2)
+![Search](https://img.shields.io/badge/Search-2EA44F)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![Multi-Index](https://img.shields.io/badge/Multi--Index-F97316)
+![LibreChat](https://img.shields.io/badge/LibreChat-0EA5E9)
+
+> **One index is never enough.** LibreChat's built-in Azure AI Search tool is limited to a single index.
+> Break that limit with one MCP server: streamable HTTP, parallel fan-out search, and new indexes added
+> by config, not code.
+
 MCP server (streamable HTTP) that exposes **multiple Azure AI Search indexes** to LibreChat agents,
 working around the built-in tool's single-index limit.
 
